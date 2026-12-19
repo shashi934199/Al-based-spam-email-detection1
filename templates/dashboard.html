@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <main class="container">
+        <h1>AI Spam Email Detection</h1>
+        <h2>Welcome, {{ name }}!</h2>
+        <p>Enter your email message below.</p>
+
+        {% for message in get_flashed_messages() %}
+            <p class="message" role="alert">{{ message }}</p>
+        {% endfor %}
+
+        <form action="{{ url_for('detect') }}" method="POST">
+            <textarea
+                name="email"
+                placeholder="Enter your email message here..."
+                maxlength="10000"
+                required
+            ></textarea>
+            <button type="submit">Detect Spam</button>
+        </form>
+
+        <div class="links">
+            <a href="{{ url_for('history') }}">Detection History</a>
+            <a href="{{ url_for('logout') }}">Logout</a>
+        </div>
+    </main>
+</body>
+</html>

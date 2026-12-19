@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Spam Email Detection</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <main class="container">
+        <h1>AI Spam Email Detection</h1>
+        <p class="subtitle">Enter an email message to check whether it is spam.</p>
+
+        {% if error %}
+            <p class="error" role="alert">{{ error }}</p>
+        {% endif %}
+
+        <form action="{{ url_for('predict') }}" method="POST">
+            <label for="email">Email message</label>
+            <textarea
+                id="email"
+                name="email"
+                placeholder="Enter email text here..."
+                maxlength="5000"
+                required
+            ></textarea>
+            <button type="submit">Detect Spam</button>
+        </form>
+    </main>
+</body>
+</html>

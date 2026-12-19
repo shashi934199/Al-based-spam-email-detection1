@@ -1,0 +1,1001 @@
+Category,Message
+spam,Congratulations! You won a prize
+ham,Hello how are you?
+spam,Claim your free reward now
+ham,Please attend the meeting tomorrow
+spam,You have won a cash prize click now
+ham,Can we reschedule our call?
+spam,Urgent! Claim your free gift today
+ham,The project report is attached
+spam,Win money instantly by replying
+ham,Thank you for your email
+spam,Limited offer get your reward now
+ham,Let us discuss this in the team meeting
+spam,Act now to receive a free vacation
+ham,I will send the updated document tonight
+spam,You are selected for a lucky draw
+ham,Please review the notes before class
+spam,Exclusive deal claim your bonus
+ham,Happy birthday have a great day
+spam,Get rich quick with this offer
+ham,The library closes at six today
+spam,Confirm your account to receive a prize
+ham,Your appointment is scheduled for Monday
+spam,Click here for an immediate cash reward
+ham,Looking forward to seeing you
+spam,You have been selected to win a large cash reward
+ham,The office will remain closed on Friday
+spam,Free entry in a prize draw reply now
+ham,Please send me the presentation by evening
+spam,Your account needs verification to avoid suspension
+ham,We have completed the first phase of the project
+spam,Claim your complimentary voucher today
+ham,Can you share the meeting agenda?
+spam,Make money from home with no experience
+ham,I have uploaded the source code
+spam,Winner congratulations collect your prize
+ham,The train arrives at ten in the morning
+spam,Cheap loans available apply immediately
+ham,Please confirm your availability for lunch
+spam,Buy now and receive a free bonus
+ham,The exam timetable has been published
+spam,Congratulations Rahul! You have won a cash prize. Claim it now at reward-now.example.
+spam,Congratulations Priya! You have won a gift card. Claim it now at claim-prize.example.
+spam,Congratulations Aman! You have won a laptop. Claim it now at lucky-win.example.
+spam,Congratulations Neha! You have won a vacation package. Claim it now at travel-deal.example.
+spam,Congratulations Vikram! You have won a smartphone. Claim it now at phone-reward.example.
+spam,Congratulations Kiran! You have won a shopping voucher. Claim it now at voucher-now.example.
+spam,Congratulations Simran! You have won a bonus payment. Claim it now at bonus-alert.example.
+spam,Congratulations Arjun! You have won a golden ticket. Claim it now at gold-win.example.
+spam,Congratulations Riya! You have won a free cruise. Claim it now at cruise-prize.example.
+spam,Congratulations Sahil! You have won a reward points. Claim it now at points-reward.example.
+spam,Congratulations Pooja! You have won a cash bonus. Claim it now at cash-now.example.
+spam,Congratulations Nikhil! You have won a electronic device. Claim it now at device-win.example.
+spam,Congratulations Anjali! You have won a exclusive voucher. Claim it now at exclusive-deal.example.
+spam,Congratulations Deepak! You have won a holiday package. Claim it now at holiday-win.example.
+spam,Congratulations Meera! You have won a monthly reward. Claim it now at monthly-prize.example.
+spam,Congratulations Rohan! You have won a premium membership. Claim it now at premium-reward.example.
+spam,Congratulations Isha! You have won a shopping bonus. Claim it now at shopping-win.example.
+spam,Congratulations Varun! You have won a lucky draw entry. Claim it now at draw-prize.example.
+spam,Congratulations Tanvi! You have won a digital reward. Claim it now at digital-bonus.example.
+spam,Congratulations Aditya! You have won a super prize. Claim it now at super-win.example.
+spam,Urgent: Your cash prize is waiting. Reply with WIN500 before tonight.
+spam,Urgent: Your gift card is waiting. Reply with GIFT250 before Friday.
+spam,Urgent: Your laptop is waiting. Reply with LAPTOP1 before 24 hours.
+spam,Urgent: Your vacation package is waiting. Reply with TRAVEL2 before tomorrow.
+spam,Urgent: Your smartphone is waiting. Reply with PHONE75 before midnight.
+spam,Urgent: Your shopping voucher is waiting. Reply with SHOP300 before this week.
+spam,Urgent: Your bonus payment is waiting. Reply with BONUS85 before today.
+spam,Urgent: Your golden ticket is waiting. Reply with GOLD500 before Sunday.
+spam,Urgent: Your free cruise is waiting. Reply with CRUISE3 before 48 hours.
+spam,Urgent: Your reward points is waiting. Reply with POINT40 before Monday.
+spam,Urgent: Your cash bonus is waiting. Reply with CASH600 before now.
+spam,Urgent: Your electronic device is waiting. Reply with DEVICE9 before Tuesday.
+spam,Urgent: Your exclusive voucher is waiting. Reply with EX150 before one hour.
+spam,Urgent: Your holiday package is waiting. Reply with HOLIDAY before Wednesday.
+spam,Urgent: Your monthly reward is waiting. Reply with MONTH70 before this evening.
+spam,Urgent: Your premium membership is waiting. Reply with PREM450 before in 12 hours.
+spam,Urgent: Your shopping bonus is waiting. Reply with SHOP350 before Thursday.
+spam,Urgent: Your lucky draw entry is waiting. Reply with DRAW400 before Saturday.
+spam,Urgent: Your digital reward is waiting. Reply with DIG550 before before noon.
+spam,Urgent: Your super prize is waiting. Reply with SUPER10 before immediately.
+spam,Exclusive offer for Rahul: get $500 cashback when you click reward-now.example.
+spam,Exclusive offer for Priya: get $250 cashback when you click claim-prize.example.
+spam,"Exclusive offer for Aman: get $1,000 cashback when you click lucky-win.example."
+spam,"Exclusive offer for Neha: get $2,000 cashback when you click travel-deal.example."
+spam,Exclusive offer for Vikram: get $750 cashback when you click phone-reward.example.
+spam,Exclusive offer for Kiran: get $300 cashback when you click voucher-now.example.
+spam,Exclusive offer for Simran: get $850 cashback when you click bonus-alert.example.
+spam,"Exclusive offer for Arjun: get $5,000 cashback when you click gold-win.example."
+spam,"Exclusive offer for Riya: get $3,000 cashback when you click cruise-prize.example."
+spam,Exclusive offer for Sahil: get $400 cashback when you click points-reward.example.
+spam,Exclusive offer for Pooja: get $600 cashback when you click cash-now.example.
+spam,Exclusive offer for Nikhil: get $900 cashback when you click device-win.example.
+spam,Exclusive offer for Anjali: get $150 cashback when you click exclusive-deal.example.
+spam,"Exclusive offer for Deepak: get $1,500 cashback when you click holiday-win.example."
+spam,Exclusive offer for Meera: get $700 cashback when you click monthly-prize.example.
+spam,Exclusive offer for Rohan: get $450 cashback when you click premium-reward.example.
+spam,Exclusive offer for Isha: get $350 cashback when you click shopping-win.example.
+spam,"Exclusive offer for Varun: get $4,000 cashback when you click draw-prize.example."
+spam,Exclusive offer for Tanvi: get $550 cashback when you click digital-bonus.example.
+spam,"Exclusive offer for Aditya: get $10,000 cashback when you click super-win.example."
+spam,You are selected for a cash prize. Confirm your details immediately.
+spam,You are selected for a gift card. Confirm your details immediately.
+spam,You are selected for a laptop. Confirm your details immediately.
+spam,You are selected for a vacation package. Confirm your details immediately.
+spam,You are selected for a smartphone. Confirm your details immediately.
+spam,You are selected for a shopping voucher. Confirm your details immediately.
+spam,You are selected for a bonus payment. Confirm your details immediately.
+spam,You are selected for a golden ticket. Confirm your details immediately.
+spam,You are selected for a free cruise. Confirm your details immediately.
+spam,You are selected for a reward points. Confirm your details immediately.
+spam,You are selected for a cash bonus. Confirm your details immediately.
+spam,You are selected for a electronic device. Confirm your details immediately.
+spam,You are selected for a exclusive voucher. Confirm your details immediately.
+spam,You are selected for a holiday package. Confirm your details immediately.
+spam,You are selected for a monthly reward. Confirm your details immediately.
+spam,You are selected for a premium membership. Confirm your details immediately.
+spam,You are selected for a shopping bonus. Confirm your details immediately.
+spam,You are selected for a lucky draw entry. Confirm your details immediately.
+spam,You are selected for a digital reward. Confirm your details immediately.
+spam,You are selected for a super prize. Confirm your details immediately.
+spam,Act now to receive a cash prize worth $500. Limited time offer.
+spam,Act now to receive a gift card worth $250. Limited time offer.
+spam,"Act now to receive a laptop worth $1,000. Limited time offer."
+spam,"Act now to receive a vacation package worth $2,000. Limited time offer."
+spam,Act now to receive a smartphone worth $750. Limited time offer.
+spam,Act now to receive a shopping voucher worth $300. Limited time offer.
+spam,Act now to receive a bonus payment worth $850. Limited time offer.
+spam,"Act now to receive a golden ticket worth $5,000. Limited time offer."
+spam,"Act now to receive a free cruise worth $3,000. Limited time offer."
+spam,Act now to receive a reward points worth $400. Limited time offer.
+spam,Act now to receive a cash bonus worth $600. Limited time offer.
+spam,Act now to receive a electronic device worth $900. Limited time offer.
+spam,Act now to receive a exclusive voucher worth $150. Limited time offer.
+spam,"Act now to receive a holiday package worth $1,500. Limited time offer."
+spam,Act now to receive a monthly reward worth $700. Limited time offer.
+spam,Act now to receive a premium membership worth $450. Limited time offer.
+spam,Act now to receive a shopping bonus worth $350. Limited time offer.
+spam,"Act now to receive a lucky draw entry worth $4,000. Limited time offer."
+spam,Act now to receive a digital reward worth $550. Limited time offer.
+spam,"Act now to receive a super prize worth $10,000. Limited time offer."
+spam,Your account has been selected for a cash prize. Verify at reward-now.example.
+spam,Your account has been selected for a gift card. Verify at claim-prize.example.
+spam,Your account has been selected for a laptop. Verify at lucky-win.example.
+spam,Your account has been selected for a vacation package. Verify at travel-deal.example.
+spam,Your account has been selected for a smartphone. Verify at phone-reward.example.
+spam,Your account has been selected for a shopping voucher. Verify at voucher-now.example.
+spam,Your account has been selected for a bonus payment. Verify at bonus-alert.example.
+spam,Your account has been selected for a golden ticket. Verify at gold-win.example.
+spam,Your account has been selected for a free cruise. Verify at cruise-prize.example.
+spam,Your account has been selected for a reward points. Verify at points-reward.example.
+spam,Your account has been selected for a cash bonus. Verify at cash-now.example.
+spam,Your account has been selected for a electronic device. Verify at device-win.example.
+spam,Your account has been selected for a exclusive voucher. Verify at exclusive-deal.example.
+spam,Your account has been selected for a holiday package. Verify at holiday-win.example.
+spam,Your account has been selected for a monthly reward. Verify at monthly-prize.example.
+spam,Your account has been selected for a premium membership. Verify at premium-reward.example.
+spam,Your account has been selected for a shopping bonus. Verify at shopping-win.example.
+spam,Your account has been selected for a lucky draw entry. Verify at draw-prize.example.
+spam,Your account has been selected for a digital reward. Verify at digital-bonus.example.
+spam,Your account has been selected for a super prize. Verify at super-win.example.
+spam,Free cash prize available today. Click reward-now.example and claim it now.
+spam,Free gift card available today. Click claim-prize.example and claim it now.
+spam,Free laptop available today. Click lucky-win.example and claim it now.
+spam,Free vacation package available today. Click travel-deal.example and claim it now.
+spam,Free smartphone available today. Click phone-reward.example and claim it now.
+spam,Free shopping voucher available today. Click voucher-now.example and claim it now.
+spam,Free bonus payment available today. Click bonus-alert.example and claim it now.
+spam,Free golden ticket available today. Click gold-win.example and claim it now.
+spam,Free free cruise available today. Click cruise-prize.example and claim it now.
+spam,Free reward points available today. Click points-reward.example and claim it now.
+spam,Free cash bonus available today. Click cash-now.example and claim it now.
+spam,Free electronic device available today. Click device-win.example and claim it now.
+spam,Free exclusive voucher available today. Click exclusive-deal.example and claim it now.
+spam,Free holiday package available today. Click holiday-win.example and claim it now.
+spam,Free monthly reward available today. Click monthly-prize.example and claim it now.
+spam,Free premium membership available today. Click premium-reward.example and claim it now.
+spam,Free shopping bonus available today. Click shopping-win.example and claim it now.
+spam,Free lucky draw entry available today. Click draw-prize.example and claim it now.
+spam,Free digital reward available today. Click digital-bonus.example and claim it now.
+spam,Free super prize available today. Click super-win.example and claim it now.
+spam,Winner alert! Ticket A123 has won $500. Reply to collect.
+spam,Winner alert! Ticket B456 has won $250. Reply to collect.
+spam,"Winner alert! Ticket C789 has won $1,000. Reply to collect."
+spam,"Winner alert! Ticket D012 has won $2,000. Reply to collect."
+spam,Winner alert! Ticket E345 has won $750. Reply to collect.
+spam,Winner alert! Ticket F678 has won $300. Reply to collect.
+spam,Winner alert! Ticket G901 has won $850. Reply to collect.
+spam,"Winner alert! Ticket H234 has won $5,000. Reply to collect."
+spam,"Winner alert! Ticket I567 has won $3,000. Reply to collect."
+spam,Winner alert! Ticket J890 has won $400. Reply to collect.
+spam,Winner alert! Ticket K123 has won $600. Reply to collect.
+spam,Winner alert! Ticket L456 has won $900. Reply to collect.
+spam,Winner alert! Ticket M789 has won $150. Reply to collect.
+spam,"Winner alert! Ticket N012 has won $1,500. Reply to collect."
+spam,Winner alert! Ticket O345 has won $700. Reply to collect.
+spam,Winner alert! Ticket P678 has won $450. Reply to collect.
+spam,Winner alert! Ticket Q901 has won $350. Reply to collect.
+spam,"Winner alert! Ticket R234 has won $4,000. Reply to collect."
+spam,Winner alert! Ticket S567 has won $550. Reply to collect.
+spam,"Winner alert! Ticket T890 has won $10,000. Reply to collect."
+spam,Claim your cash prize before tonight. No purchase required.
+spam,Claim your gift card before Friday. No purchase required.
+spam,Claim your laptop before 24 hours. No purchase required.
+spam,Claim your vacation package before tomorrow. No purchase required.
+spam,Claim your smartphone before midnight. No purchase required.
+spam,Claim your shopping voucher before this week. No purchase required.
+spam,Claim your bonus payment before today. No purchase required.
+spam,Claim your golden ticket before Sunday. No purchase required.
+spam,Claim your free cruise before 48 hours. No purchase required.
+spam,Claim your reward points before Monday. No purchase required.
+spam,Claim your cash bonus before now. No purchase required.
+spam,Claim your electronic device before Tuesday. No purchase required.
+spam,Claim your exclusive voucher before one hour. No purchase required.
+spam,Claim your holiday package before Wednesday. No purchase required.
+spam,Claim your monthly reward before this evening. No purchase required.
+spam,Claim your premium membership before in 12 hours. No purchase required.
+spam,Claim your shopping bonus before Thursday. No purchase required.
+spam,Claim your lucky draw entry before Saturday. No purchase required.
+spam,Claim your digital reward before before noon. No purchase required.
+spam,Claim your super prize before immediately. No purchase required.
+spam,"Dear Rahul, you have received $500 as a reward. Confirm now."
+spam,"Dear Priya, you have received $250 as a reward. Confirm now."
+spam,"Dear Aman, you have received $1,000 as a reward. Confirm now."
+spam,"Dear Neha, you have received $2,000 as a reward. Confirm now."
+spam,"Dear Vikram, you have received $750 as a reward. Confirm now."
+spam,"Dear Kiran, you have received $300 as a reward. Confirm now."
+spam,"Dear Simran, you have received $850 as a reward. Confirm now."
+spam,"Dear Arjun, you have received $5,000 as a reward. Confirm now."
+spam,"Dear Riya, you have received $3,000 as a reward. Confirm now."
+spam,"Dear Sahil, you have received $400 as a reward. Confirm now."
+spam,"Dear Pooja, you have received $600 as a reward. Confirm now."
+spam,"Dear Nikhil, you have received $900 as a reward. Confirm now."
+spam,"Dear Anjali, you have received $150 as a reward. Confirm now."
+spam,"Dear Deepak, you have received $1,500 as a reward. Confirm now."
+spam,"Dear Meera, you have received $700 as a reward. Confirm now."
+spam,"Dear Rohan, you have received $450 as a reward. Confirm now."
+spam,"Dear Isha, you have received $350 as a reward. Confirm now."
+spam,"Dear Varun, you have received $4,000 as a reward. Confirm now."
+spam,"Dear Tanvi, you have received $550 as a reward. Confirm now."
+spam,"Dear Aditya, you have received $10,000 as a reward. Confirm now."
+spam,Special promotion: $500 reward for completing this offer.
+spam,Special promotion: $250 reward for completing this offer.
+spam,"Special promotion: $1,000 reward for completing this offer."
+spam,"Special promotion: $2,000 reward for completing this offer."
+spam,Special promotion: $750 reward for completing this offer.
+spam,Special promotion: $300 reward for completing this offer.
+spam,Special promotion: $850 reward for completing this offer.
+spam,"Special promotion: $5,000 reward for completing this offer."
+spam,"Special promotion: $3,000 reward for completing this offer."
+spam,Special promotion: $400 reward for completing this offer.
+spam,Special promotion: $600 reward for completing this offer.
+spam,Special promotion: $900 reward for completing this offer.
+spam,Special promotion: $150 reward for completing this offer.
+spam,"Special promotion: $1,500 reward for completing this offer."
+spam,Special promotion: $700 reward for completing this offer.
+spam,Special promotion: $450 reward for completing this offer.
+spam,Special promotion: $350 reward for completing this offer.
+spam,"Special promotion: $4,000 reward for completing this offer."
+spam,Special promotion: $550 reward for completing this offer.
+spam,"Special promotion: $10,000 reward for completing this offer."
+spam,Your payment is ready. Click reward-now.example to receive your $500.
+spam,Your payment is ready. Click claim-prize.example to receive your $250.
+spam,"Your payment is ready. Click lucky-win.example to receive your $1,000."
+spam,"Your payment is ready. Click travel-deal.example to receive your $2,000."
+spam,Your payment is ready. Click phone-reward.example to receive your $750.
+spam,Your payment is ready. Click voucher-now.example to receive your $300.
+spam,Your payment is ready. Click bonus-alert.example to receive your $850.
+spam,"Your payment is ready. Click gold-win.example to receive your $5,000."
+spam,"Your payment is ready. Click cruise-prize.example to receive your $3,000."
+spam,Your payment is ready. Click points-reward.example to receive your $400.
+spam,Your payment is ready. Click cash-now.example to receive your $600.
+spam,Your payment is ready. Click device-win.example to receive your $900.
+spam,Your payment is ready. Click exclusive-deal.example to receive your $150.
+spam,"Your payment is ready. Click holiday-win.example to receive your $1,500."
+spam,Your payment is ready. Click monthly-prize.example to receive your $700.
+spam,Your payment is ready. Click premium-reward.example to receive your $450.
+spam,Your payment is ready. Click shopping-win.example to receive your $350.
+spam,"Your payment is ready. Click draw-prize.example to receive your $4,000."
+spam,Your payment is ready. Click digital-bonus.example to receive your $550.
+spam,"Your payment is ready. Click super-win.example to receive your $10,000."
+spam,Get a free cash prize today by visiting reward-now.example before tonight.
+spam,Get a free gift card today by visiting claim-prize.example before Friday.
+spam,Get a free laptop today by visiting lucky-win.example before 24 hours.
+spam,Get a free vacation package today by visiting travel-deal.example before tomorrow.
+spam,Get a free smartphone today by visiting phone-reward.example before midnight.
+spam,Get a free shopping voucher today by visiting voucher-now.example before this week.
+spam,Get a free bonus payment today by visiting bonus-alert.example before today.
+spam,Get a free golden ticket today by visiting gold-win.example before Sunday.
+spam,Get a free free cruise today by visiting cruise-prize.example before 48 hours.
+spam,Get a free reward points today by visiting points-reward.example before Monday.
+spam,Get a free cash bonus today by visiting cash-now.example before now.
+spam,Get a free electronic device today by visiting device-win.example before Tuesday.
+spam,Get a free exclusive voucher today by visiting exclusive-deal.example before one hour.
+spam,Get a free holiday package today by visiting holiday-win.example before Wednesday.
+spam,Get a free monthly reward today by visiting monthly-prize.example before this evening.
+spam,Get a free premium membership today by visiting premium-reward.example before in 12 hours.
+spam,Get a free shopping bonus today by visiting shopping-win.example before Thursday.
+spam,Get a free lucky draw entry today by visiting draw-prize.example before Saturday.
+spam,Get a free digital reward today by visiting digital-bonus.example before before noon.
+spam,Get a free super prize today by visiting super-win.example before immediately.
+spam,Congratulations! Ticket A123 is the lucky winner of $500.
+spam,Congratulations! Ticket B456 is the lucky winner of $250.
+spam,"Congratulations! Ticket C789 is the lucky winner of $1,000."
+spam,"Congratulations! Ticket D012 is the lucky winner of $2,000."
+spam,Congratulations! Ticket E345 is the lucky winner of $750.
+spam,Congratulations! Ticket F678 is the lucky winner of $300.
+spam,Congratulations! Ticket G901 is the lucky winner of $850.
+spam,"Congratulations! Ticket H234 is the lucky winner of $5,000."
+spam,"Congratulations! Ticket I567 is the lucky winner of $3,000."
+spam,Congratulations! Ticket J890 is the lucky winner of $400.
+spam,Congratulations! Ticket K123 is the lucky winner of $600.
+spam,Congratulations! Ticket L456 is the lucky winner of $900.
+spam,Congratulations! Ticket M789 is the lucky winner of $150.
+spam,"Congratulations! Ticket N012 is the lucky winner of $1,500."
+spam,Congratulations! Ticket O345 is the lucky winner of $700.
+spam,Congratulations! Ticket P678 is the lucky winner of $450.
+spam,Congratulations! Ticket Q901 is the lucky winner of $350.
+spam,"Congratulations! Ticket R234 is the lucky winner of $4,000."
+spam,Congratulations! Ticket S567 is the lucky winner of $550.
+spam,"Congratulations! Ticket T890 is the lucky winner of $10,000."
+spam,Immediate action required: unlock your cash prize at reward-now.example.
+spam,Immediate action required: unlock your gift card at claim-prize.example.
+spam,Immediate action required: unlock your laptop at lucky-win.example.
+spam,Immediate action required: unlock your vacation package at travel-deal.example.
+spam,Immediate action required: unlock your smartphone at phone-reward.example.
+spam,Immediate action required: unlock your shopping voucher at voucher-now.example.
+spam,Immediate action required: unlock your bonus payment at bonus-alert.example.
+spam,Immediate action required: unlock your golden ticket at gold-win.example.
+spam,Immediate action required: unlock your free cruise at cruise-prize.example.
+spam,Immediate action required: unlock your reward points at points-reward.example.
+spam,Immediate action required: unlock your cash bonus at cash-now.example.
+spam,Immediate action required: unlock your electronic device at device-win.example.
+spam,Immediate action required: unlock your exclusive voucher at exclusive-deal.example.
+spam,Immediate action required: unlock your holiday package at holiday-win.example.
+spam,Immediate action required: unlock your monthly reward at monthly-prize.example.
+spam,Immediate action required: unlock your premium membership at premium-reward.example.
+spam,Immediate action required: unlock your shopping bonus at shopping-win.example.
+spam,Immediate action required: unlock your lucky draw entry at draw-prize.example.
+spam,Immediate action required: unlock your digital reward at digital-bonus.example.
+spam,Immediate action required: unlock your super prize at super-win.example.
+spam,You have been chosen for an exclusive cash prize. Click today.
+spam,You have been chosen for an exclusive gift card. Reply today.
+spam,You have been chosen for an exclusive laptop. Verify today.
+spam,You have been chosen for an exclusive vacation package. Confirm today.
+spam,You have been chosen for an exclusive smartphone. Submit today.
+spam,You have been chosen for an exclusive shopping voucher. Open today.
+spam,You have been chosen for an exclusive bonus payment. Click today.
+spam,You have been chosen for an exclusive golden ticket. Reply today.
+spam,You have been chosen for an exclusive free cruise. Confirm today.
+spam,You have been chosen for an exclusive reward points. Verify today.
+spam,You have been chosen for an exclusive cash bonus. Submit today.
+spam,You have been chosen for an exclusive electronic device. Open today.
+spam,You have been chosen for an exclusive exclusive voucher. Click today.
+spam,You have been chosen for an exclusive holiday package. Reply today.
+spam,You have been chosen for an exclusive monthly reward. Confirm today.
+spam,You have been chosen for an exclusive premium membership. Verify today.
+spam,You have been chosen for an exclusive shopping bonus. Submit today.
+spam,You have been chosen for an exclusive lucky draw entry. Open today.
+spam,You have been chosen for an exclusive digital reward. Click today.
+spam,You have been chosen for an exclusive super prize. Reply today.
+spam,Earn $500 from home with this simple opportunity. Start now.
+spam,Earn $250 from home with this simple opportunity. Start now.
+spam,"Earn $1,000 from home with this simple opportunity. Start now."
+spam,"Earn $2,000 from home with this simple opportunity. Start now."
+spam,Earn $750 from home with this simple opportunity. Start now.
+spam,Earn $300 from home with this simple opportunity. Start now.
+spam,Earn $850 from home with this simple opportunity. Start now.
+spam,"Earn $5,000 from home with this simple opportunity. Start now."
+spam,"Earn $3,000 from home with this simple opportunity. Start now."
+spam,Earn $400 from home with this simple opportunity. Start now.
+spam,Earn $600 from home with this simple opportunity. Start now.
+spam,Earn $900 from home with this simple opportunity. Start now.
+spam,Earn $150 from home with this simple opportunity. Start now.
+spam,"Earn $1,500 from home with this simple opportunity. Start now."
+spam,Earn $700 from home with this simple opportunity. Start now.
+spam,Earn $450 from home with this simple opportunity. Start now.
+spam,Earn $350 from home with this simple opportunity. Start now.
+spam,"Earn $4,000 from home with this simple opportunity. Start now."
+spam,Earn $550 from home with this simple opportunity. Start now.
+spam,"Earn $10,000 from home with this simple opportunity. Start now."
+spam,Limited offer: buy one and receive a free cash prize. Visit reward-now.example.
+spam,Limited offer: buy one and receive a free gift card. Visit claim-prize.example.
+spam,Limited offer: buy one and receive a free laptop. Visit lucky-win.example.
+spam,Limited offer: buy one and receive a free vacation package. Visit travel-deal.example.
+spam,Limited offer: buy one and receive a free smartphone. Visit phone-reward.example.
+spam,Limited offer: buy one and receive a free shopping voucher. Visit voucher-now.example.
+spam,Limited offer: buy one and receive a free bonus payment. Visit bonus-alert.example.
+spam,Limited offer: buy one and receive a free golden ticket. Visit gold-win.example.
+spam,Limited offer: buy one and receive a free free cruise. Visit cruise-prize.example.
+spam,Limited offer: buy one and receive a free reward points. Visit points-reward.example.
+spam,Limited offer: buy one and receive a free cash bonus. Visit cash-now.example.
+spam,Limited offer: buy one and receive a free electronic device. Visit device-win.example.
+spam,Limited offer: buy one and receive a free exclusive voucher. Visit exclusive-deal.example.
+spam,Limited offer: buy one and receive a free holiday package. Visit holiday-win.example.
+spam,Limited offer: buy one and receive a free monthly reward. Visit monthly-prize.example.
+spam,Limited offer: buy one and receive a free premium membership. Visit premium-reward.example.
+spam,Limited offer: buy one and receive a free shopping bonus. Visit shopping-win.example.
+spam,Limited offer: buy one and receive a free lucky draw entry. Visit draw-prize.example.
+spam,Limited offer: buy one and receive a free digital reward. Visit digital-bonus.example.
+spam,Limited offer: buy one and receive a free super prize. Visit super-win.example.
+spam,Your lucky number A123 has won $500. Claim before tonight.
+spam,Your lucky number B456 has won $250. Claim before Friday.
+spam,"Your lucky number C789 has won $1,000. Claim before 24 hours."
+spam,"Your lucky number D012 has won $2,000. Claim before tomorrow."
+spam,Your lucky number E345 has won $750. Claim before midnight.
+spam,Your lucky number F678 has won $300. Claim before this week.
+spam,Your lucky number G901 has won $850. Claim before today.
+spam,"Your lucky number H234 has won $5,000. Claim before Sunday."
+spam,"Your lucky number I567 has won $3,000. Claim before 48 hours."
+spam,Your lucky number J890 has won $400. Claim before Monday.
+spam,Your lucky number K123 has won $600. Claim before now.
+spam,Your lucky number L456 has won $900. Claim before Tuesday.
+spam,Your lucky number M789 has won $150. Claim before one hour.
+spam,"Your lucky number N012 has won $1,500. Claim before Wednesday."
+spam,Your lucky number O345 has won $700. Claim before this evening.
+spam,Your lucky number P678 has won $450. Claim before in 12 hours.
+spam,Your lucky number Q901 has won $350. Claim before Thursday.
+spam,"Your lucky number R234 has won $4,000. Claim before Saturday."
+spam,Your lucky number S567 has won $550. Claim before before noon.
+spam,"Your lucky number T890 has won $10,000. Claim before immediately."
+spam,Final notice: your cash prize expires today. Confirm at reward-now.example.
+spam,Final notice: your gift card expires today. Confirm at claim-prize.example.
+spam,Final notice: your laptop expires today. Confirm at lucky-win.example.
+spam,Final notice: your vacation package expires today. Confirm at travel-deal.example.
+spam,Final notice: your smartphone expires today. Confirm at phone-reward.example.
+spam,Final notice: your shopping voucher expires today. Confirm at voucher-now.example.
+spam,Final notice: your bonus payment expires today. Confirm at bonus-alert.example.
+spam,Final notice: your golden ticket expires today. Confirm at gold-win.example.
+spam,Final notice: your free cruise expires today. Confirm at cruise-prize.example.
+spam,Final notice: your reward points expires today. Confirm at points-reward.example.
+spam,Final notice: your cash bonus expires today. Confirm at cash-now.example.
+spam,Final notice: your electronic device expires today. Confirm at device-win.example.
+spam,Final notice: your exclusive voucher expires today. Confirm at exclusive-deal.example.
+spam,Final notice: your holiday package expires today. Confirm at holiday-win.example.
+spam,Final notice: your monthly reward expires today. Confirm at monthly-prize.example.
+spam,Final notice: your premium membership expires today. Confirm at premium-reward.example.
+spam,Final notice: your shopping bonus expires today. Confirm at shopping-win.example.
+spam,Final notice: your lucky draw entry expires today. Confirm at draw-prize.example.
+spam,Final notice: your digital reward expires today. Confirm at digital-bonus.example.
+spam,Final notice: your super prize expires today. Confirm at super-win.example.
+spam,Get rich quickly with this verified offer. Deposit $500 today.
+spam,Get rich quickly with this verified offer. Deposit $250 today.
+spam,"Get rich quickly with this verified offer. Deposit $1,000 today."
+spam,"Get rich quickly with this verified offer. Deposit $2,000 today."
+spam,Get rich quickly with this verified offer. Deposit $750 today.
+spam,Get rich quickly with this verified offer. Deposit $300 today.
+spam,Get rich quickly with this verified offer. Deposit $850 today.
+spam,"Get rich quickly with this verified offer. Deposit $5,000 today."
+spam,"Get rich quickly with this verified offer. Deposit $3,000 today."
+spam,Get rich quickly with this verified offer. Deposit $400 today.
+spam,Get rich quickly with this verified offer. Deposit $600 today.
+spam,Get rich quickly with this verified offer. Deposit $900 today.
+spam,Get rich quickly with this verified offer. Deposit $150 today.
+spam,"Get rich quickly with this verified offer. Deposit $1,500 today."
+spam,Get rich quickly with this verified offer. Deposit $700 today.
+spam,Get rich quickly with this verified offer. Deposit $450 today.
+spam,Get rich quickly with this verified offer. Deposit $350 today.
+spam,"Get rich quickly with this verified offer. Deposit $4,000 today."
+spam,Get rich quickly with this verified offer. Deposit $550 today.
+spam,"Get rich quickly with this verified offer. Deposit $10,000 today."
+spam,Receive a cash prize instantly when you Click through reward-now.example.
+spam,Receive a gift card instantly when you Reply through claim-prize.example.
+spam,Receive a laptop instantly when you Verify through lucky-win.example.
+spam,Receive a vacation package instantly when you Confirm through travel-deal.example.
+spam,Receive a smartphone instantly when you Submit through phone-reward.example.
+spam,Receive a shopping voucher instantly when you Open through voucher-now.example.
+spam,Receive a bonus payment instantly when you Click through bonus-alert.example.
+spam,Receive a golden ticket instantly when you Reply through gold-win.example.
+spam,Receive a free cruise instantly when you Confirm through cruise-prize.example.
+spam,Receive a reward points instantly when you Verify through points-reward.example.
+spam,Receive a cash bonus instantly when you Submit through cash-now.example.
+spam,Receive a electronic device instantly when you Open through device-win.example.
+spam,Receive a exclusive voucher instantly when you Click through exclusive-deal.example.
+spam,Receive a holiday package instantly when you Reply through holiday-win.example.
+spam,Receive a monthly reward instantly when you Confirm through monthly-prize.example.
+spam,Receive a premium membership instantly when you Verify through premium-reward.example.
+spam,Receive a shopping bonus instantly when you Submit through shopping-win.example.
+spam,Receive a lucky draw entry instantly when you Open through draw-prize.example.
+spam,Receive a digital reward instantly when you Click through digital-bonus.example.
+spam,Receive a super prize instantly when you Reply through super-win.example.
+spam,Amazing reward waiting for Rahul. Enter code WIN500 to claim.
+spam,Amazing reward waiting for Priya. Enter code GIFT250 to claim.
+spam,Amazing reward waiting for Aman. Enter code LAPTOP1 to claim.
+spam,Amazing reward waiting for Neha. Enter code TRAVEL2 to claim.
+spam,Amazing reward waiting for Vikram. Enter code PHONE75 to claim.
+spam,Amazing reward waiting for Kiran. Enter code SHOP300 to claim.
+spam,Amazing reward waiting for Simran. Enter code BONUS85 to claim.
+spam,Amazing reward waiting for Arjun. Enter code GOLD500 to claim.
+spam,Amazing reward waiting for Riya. Enter code CRUISE3 to claim.
+spam,Amazing reward waiting for Sahil. Enter code POINT40 to claim.
+spam,Amazing reward waiting for Pooja. Enter code CASH600 to claim.
+spam,Amazing reward waiting for Nikhil. Enter code DEVICE9 to claim.
+spam,Amazing reward waiting for Anjali. Enter code EX150 to claim.
+spam,Amazing reward waiting for Deepak. Enter code HOLIDAY to claim.
+spam,Amazing reward waiting for Meera. Enter code MONTH70 to claim.
+spam,Amazing reward waiting for Rohan. Enter code PREM450 to claim.
+spam,Amazing reward waiting for Isha. Enter code SHOP350 to claim.
+spam,Amazing reward waiting for Varun. Enter code DRAW400 to claim.
+spam,Amazing reward waiting for Tanvi. Enter code DIG550 to claim.
+spam,Amazing reward waiting for Aditya. Enter code SUPER10 to claim.
+spam,You qualify for $500 cash reward. Click now to receive it.
+spam,You qualify for $250 cash reward. Reply now to receive it.
+spam,"You qualify for $1,000 cash reward. Verify now to receive it."
+spam,"You qualify for $2,000 cash reward. Confirm now to receive it."
+spam,You qualify for $750 cash reward. Submit now to receive it.
+spam,You qualify for $300 cash reward. Open now to receive it.
+spam,You qualify for $850 cash reward. Click now to receive it.
+spam,"You qualify for $5,000 cash reward. Reply now to receive it."
+spam,"You qualify for $3,000 cash reward. Confirm now to receive it."
+spam,You qualify for $400 cash reward. Verify now to receive it.
+spam,You qualify for $600 cash reward. Submit now to receive it.
+spam,You qualify for $900 cash reward. Open now to receive it.
+spam,You qualify for $150 cash reward. Click now to receive it.
+spam,"You qualify for $1,500 cash reward. Reply now to receive it."
+spam,You qualify for $700 cash reward. Confirm now to receive it.
+spam,You qualify for $450 cash reward. Verify now to receive it.
+spam,You qualify for $350 cash reward. Submit now to receive it.
+spam,"You qualify for $4,000 cash reward. Open now to receive it."
+spam,You qualify for $550 cash reward. Click now to receive it.
+spam,"You qualify for $10,000 cash reward. Reply now to receive it."
+ham,"Hi Rahul, please review the project document before Friday."
+ham,"Hi Priya, please review the design document before Wednesday."
+ham,"Hi Aman, please review the research document before Thursday."
+ham,"Hi Neha, please review the testing document before Monday."
+ham,"Hi Vikram, please review the budget document before Tuesday."
+ham,"Hi Kiran, please review the security document before Sunday."
+ham,"Hi Simran, please review the interview document before Friday."
+ham,"Hi Arjun, please review the coding document before Saturday."
+ham,"Hi Riya, please review the marketing document before Monday."
+ham,"Hi Sahil, please review the documentation document before Tuesday."
+ham,"Hi Pooja, please review the evaluation document before Wednesday."
+ham,"Hi Nikhil, please review the deployment document before Thursday."
+ham,"Hi Anjali, please review the requirements document before Friday."
+ham,"Hi Deepak, please review the database document before Monday."
+ham,"Hi Meera, please review the UI review document before Saturday."
+ham,"Hi Rohan, please review the performance document before Sunday."
+ham,"Hi Isha, please review the meeting document before Tuesday."
+ham,"Hi Varun, please review the training document before Wednesday."
+ham,"Hi Tanvi, please review the feedback document before Thursday."
+ham,"Hi Aditya, please review the exam document before Friday."
+ham,"Hello Rahul, can we schedule the project meeting for Monday at 10 AM?"
+ham,"Hello Priya, can we schedule the design meeting for Tuesday at 11 AM?"
+ham,"Hello Aman, can we schedule the research meeting for Wednesday at 2 PM?"
+ham,"Hello Neha, can we schedule the testing meeting for Thursday at 3 PM?"
+ham,"Hello Vikram, can we schedule the budget meeting for Friday at 9 AM?"
+ham,"Hello Kiran, can we schedule the security meeting for Saturday at 4 PM?"
+ham,"Hello Simran, can we schedule the interview meeting for Monday at 12 PM?"
+ham,"Hello Arjun, can we schedule the coding meeting for Tuesday at 5 PM?"
+ham,"Hello Riya, can we schedule the marketing meeting for Wednesday at 1 PM?"
+ham,"Hello Sahil, can we schedule the documentation meeting for Thursday at 10 AM?"
+ham,"Hello Pooja, can we schedule the evaluation meeting for Friday at 11 AM?"
+ham,"Hello Nikhil, can we schedule the deployment meeting for Saturday at 2 PM?"
+ham,"Hello Anjali, can we schedule the requirements meeting for Monday at 3 PM?"
+ham,"Hello Deepak, can we schedule the database meeting for Tuesday at 9 AM?"
+ham,"Hello Meera, can we schedule the UI review meeting for Wednesday at 4 PM?"
+ham,"Hello Rohan, can we schedule the performance meeting for Thursday at 12 PM?"
+ham,"Hello Isha, can we schedule the meeting meeting for Friday at 1 PM?"
+ham,"Hello Varun, can we schedule the training meeting for Saturday at 10 AM?"
+ham,"Hello Tanvi, can we schedule the feedback meeting for Monday at 5 PM?"
+ham,"Hello Aditya, can we schedule the exam meeting for Tuesday at 8 AM?"
+ham,The website team has uploaded the latest report for your review.
+ham,The mobile app team has uploaded the latest wireframes for your review.
+ham,The AI model team has uploaded the latest results for your review.
+ham,The database team has uploaded the latest test plan for your review.
+ham,The college portal team has uploaded the latest summary for your review.
+ham,The cloud system team has uploaded the latest audit notes for your review.
+ham,The placement team has uploaded the latest schedule for your review.
+ham,The web dashboard team has uploaded the latest source code for your review.
+ham,The product launch team has uploaded the latest presentation for your review.
+ham,The API team has uploaded the latest manual for your review.
+ham,The final year team has uploaded the latest rubric for your review.
+ham,The backend team has uploaded the latest deployment guide for your review.
+ham,The student portal team has uploaded the latest requirements list for your review.
+ham,The library system team has uploaded the latest schema for your review.
+ham,The attendance app team has uploaded the latest screenshots for your review.
+ham,The analytics team has uploaded the latest benchmark for your review.
+ham,The robotics team has uploaded the latest agenda for your review.
+ham,The machine learning team has uploaded the latest worksheet for your review.
+ham,The chatbot team has uploaded the latest feedback form for your review.
+ham,The coursework team has uploaded the latest timetable for your review.
+ham,Reminder: project starts at 10 AM on Monday in Conference Room A.
+ham,Reminder: design starts at 11 AM on Tuesday in Meeting Room 2.
+ham,Reminder: research starts at 2 PM on Wednesday in Lab 3.
+ham,Reminder: testing starts at 3 PM on Thursday in Room 101.
+ham,Reminder: budget starts at 9 AM on Friday in Admin Office.
+ham,Reminder: security starts at 4 PM on Saturday in Server Room.
+ham,Reminder: interview starts at 12 PM on Monday in Training Hall.
+ham,Reminder: coding starts at 5 PM on Tuesday in Computer Lab.
+ham,Reminder: marketing starts at 1 PM on Wednesday in Seminar Hall.
+ham,Reminder: documentation starts at 10 AM on Thursday in Library.
+ham,Reminder: evaluation starts at 11 AM on Friday in Department Office.
+ham,Reminder: deployment starts at 2 PM on Saturday in Lab 4.
+ham,Reminder: requirements starts at 3 PM on Monday in Room 204.
+ham,Reminder: database starts at 9 AM on Tuesday in Database Lab.
+ham,Reminder: UI review starts at 4 PM on Wednesday in Design Studio.
+ham,Reminder: performance starts at 12 PM on Thursday in Innovation Lab.
+ham,Reminder: meeting starts at 1 PM on Friday in Workshop.
+ham,Reminder: training starts at 10 AM on Saturday in Training Lab.
+ham,Reminder: feedback starts at 5 PM on Monday in Room 305.
+ham,Reminder: exam starts at 8 AM on Tuesday in Exam Hall.
+ham,Please send the report for the website project by Friday.
+ham,Please send the wireframes for the mobile app project by Wednesday.
+ham,Please send the results for the AI model project by Thursday.
+ham,Please send the test plan for the database project by Monday.
+ham,Please send the summary for the college portal project by Tuesday.
+ham,Please send the audit notes for the cloud system project by Sunday.
+ham,Please send the schedule for the placement project by Friday.
+ham,Please send the source code for the web dashboard project by Saturday.
+ham,Please send the presentation for the product launch project by Monday.
+ham,Please send the manual for the API project by Tuesday.
+ham,Please send the rubric for the final year project by Wednesday.
+ham,Please send the deployment guide for the backend project by Thursday.
+ham,Please send the requirements list for the student portal project by Friday.
+ham,Please send the schema for the library system project by Monday.
+ham,Please send the screenshots for the attendance app project by Saturday.
+ham,Please send the benchmark for the analytics project by Sunday.
+ham,Please send the agenda for the robotics project by Tuesday.
+ham,Please send the worksheet for the machine learning project by Wednesday.
+ham,Please send the feedback form for the chatbot project by Thursday.
+ham,Please send the timetable for the coursework project by Friday.
+ham,Thanks for your email. I will respond about project tomorrow.
+ham,Thanks for your email. I will respond about design tomorrow.
+ham,Thanks for your email. I will respond about research tomorrow.
+ham,Thanks for your email. I will respond about testing tomorrow.
+ham,Thanks for your email. I will respond about budget tomorrow.
+ham,Thanks for your email. I will respond about security tomorrow.
+ham,Thanks for your email. I will respond about interview tomorrow.
+ham,Thanks for your email. I will respond about coding tomorrow.
+ham,Thanks for your email. I will respond about marketing tomorrow.
+ham,Thanks for your email. I will respond about documentation tomorrow.
+ham,Thanks for your email. I will respond about evaluation tomorrow.
+ham,Thanks for your email. I will respond about deployment tomorrow.
+ham,Thanks for your email. I will respond about requirements tomorrow.
+ham,Thanks for your email. I will respond about database tomorrow.
+ham,Thanks for your email. I will respond about UI review tomorrow.
+ham,Thanks for your email. I will respond about performance tomorrow.
+ham,Thanks for your email. I will respond about meeting tomorrow.
+ham,Thanks for your email. I will respond about training tomorrow.
+ham,Thanks for your email. I will respond about feedback tomorrow.
+ham,Thanks for your email. I will respond about exam tomorrow.
+ham,Can you share the project notes from our meeting on Monday?
+ham,Can you share the design notes from our meeting on Tuesday?
+ham,Can you share the research notes from our meeting on Wednesday?
+ham,Can you share the testing notes from our meeting on Thursday?
+ham,Can you share the budget notes from our meeting on Friday?
+ham,Can you share the security notes from our meeting on Saturday?
+ham,Can you share the interview notes from our meeting on Monday?
+ham,Can you share the coding notes from our meeting on Tuesday?
+ham,Can you share the marketing notes from our meeting on Wednesday?
+ham,Can you share the documentation notes from our meeting on Thursday?
+ham,Can you share the evaluation notes from our meeting on Friday?
+ham,Can you share the deployment notes from our meeting on Saturday?
+ham,Can you share the requirements notes from our meeting on Monday?
+ham,Can you share the database notes from our meeting on Tuesday?
+ham,Can you share the UI review notes from our meeting on Wednesday?
+ham,Can you share the performance notes from our meeting on Thursday?
+ham,Can you share the meeting notes from our meeting on Friday?
+ham,Can you share the training notes from our meeting on Saturday?
+ham,Can you share the feedback notes from our meeting on Monday?
+ham,Can you share the exam notes from our meeting on Tuesday?
+ham,The website update is ready. Please check the attached report.
+ham,The mobile app update is ready. Please check the attached wireframes.
+ham,The AI model update is ready. Please check the attached results.
+ham,The database update is ready. Please check the attached test plan.
+ham,The college portal update is ready. Please check the attached summary.
+ham,The cloud system update is ready. Please check the attached audit notes.
+ham,The placement update is ready. Please check the attached schedule.
+ham,The web dashboard update is ready. Please check the attached source code.
+ham,The product launch update is ready. Please check the attached presentation.
+ham,The API update is ready. Please check the attached manual.
+ham,The final year update is ready. Please check the attached rubric.
+ham,The backend update is ready. Please check the attached deployment guide.
+ham,The student portal update is ready. Please check the attached requirements list.
+ham,The library system update is ready. Please check the attached schema.
+ham,The attendance app update is ready. Please check the attached screenshots.
+ham,The analytics update is ready. Please check the attached benchmark.
+ham,The robotics update is ready. Please check the attached agenda.
+ham,The machine learning update is ready. Please check the attached worksheet.
+ham,The chatbot update is ready. Please check the attached feedback form.
+ham,The coursework update is ready. Please check the attached timetable.
+ham,"Hi Rahul, I have added your comments to the project report."
+ham,"Hi Priya, I have added your comments to the design report."
+ham,"Hi Aman, I have added your comments to the research report."
+ham,"Hi Neha, I have added your comments to the testing report."
+ham,"Hi Vikram, I have added your comments to the budget report."
+ham,"Hi Kiran, I have added your comments to the security report."
+ham,"Hi Simran, I have added your comments to the interview report."
+ham,"Hi Arjun, I have added your comments to the coding report."
+ham,"Hi Riya, I have added your comments to the marketing report."
+ham,"Hi Sahil, I have added your comments to the documentation report."
+ham,"Hi Pooja, I have added your comments to the evaluation report."
+ham,"Hi Nikhil, I have added your comments to the deployment report."
+ham,"Hi Anjali, I have added your comments to the requirements report."
+ham,"Hi Deepak, I have added your comments to the database report."
+ham,"Hi Meera, I have added your comments to the UI review report."
+ham,"Hi Rohan, I have added your comments to the performance report."
+ham,"Hi Isha, I have added your comments to the meeting report."
+ham,"Hi Varun, I have added your comments to the training report."
+ham,"Hi Tanvi, I have added your comments to the feedback report."
+ham,"Hi Aditya, I have added your comments to the exam report."
+ham,Our team will discuss project at 10 AM in Conference Room A.
+ham,Our team will discuss design at 11 AM in Meeting Room 2.
+ham,Our team will discuss research at 2 PM in Lab 3.
+ham,Our team will discuss testing at 3 PM in Room 101.
+ham,Our team will discuss budget at 9 AM in Admin Office.
+ham,Our team will discuss security at 4 PM in Server Room.
+ham,Our team will discuss interview at 12 PM in Training Hall.
+ham,Our team will discuss coding at 5 PM in Computer Lab.
+ham,Our team will discuss marketing at 1 PM in Seminar Hall.
+ham,Our team will discuss documentation at 10 AM in Library.
+ham,Our team will discuss evaluation at 11 AM in Department Office.
+ham,Our team will discuss deployment at 2 PM in Lab 4.
+ham,Our team will discuss requirements at 3 PM in Room 204.
+ham,Our team will discuss database at 9 AM in Database Lab.
+ham,Our team will discuss UI review at 4 PM in Design Studio.
+ham,Our team will discuss performance at 12 PM in Innovation Lab.
+ham,Our team will discuss meeting at 1 PM in Workshop.
+ham,Our team will discuss training at 10 AM in Training Lab.
+ham,Our team will discuss feedback at 5 PM in Room 305.
+ham,Our team will discuss exam at 8 AM in Exam Hall.
+ham,Please confirm whether you can attend the website review on Monday.
+ham,Please confirm whether you can attend the mobile app review on Tuesday.
+ham,Please confirm whether you can attend the AI model review on Wednesday.
+ham,Please confirm whether you can attend the database review on Thursday.
+ham,Please confirm whether you can attend the college portal review on Friday.
+ham,Please confirm whether you can attend the cloud system review on Saturday.
+ham,Please confirm whether you can attend the placement review on Monday.
+ham,Please confirm whether you can attend the web dashboard review on Tuesday.
+ham,Please confirm whether you can attend the product launch review on Wednesday.
+ham,Please confirm whether you can attend the API review on Thursday.
+ham,Please confirm whether you can attend the final year review on Friday.
+ham,Please confirm whether you can attend the backend review on Saturday.
+ham,Please confirm whether you can attend the student portal review on Monday.
+ham,Please confirm whether you can attend the library system review on Tuesday.
+ham,Please confirm whether you can attend the attendance app review on Wednesday.
+ham,Please confirm whether you can attend the analytics review on Thursday.
+ham,Please confirm whether you can attend the robotics review on Friday.
+ham,Please confirm whether you can attend the machine learning review on Saturday.
+ham,Please confirm whether you can attend the chatbot review on Monday.
+ham,Please confirm whether you can attend the coursework review on Tuesday.
+ham,I have completed the project task and sent the updated report.
+ham,I have completed the design task and sent the updated wireframes.
+ham,I have completed the research task and sent the updated results.
+ham,I have completed the testing task and sent the updated test plan.
+ham,I have completed the budget task and sent the updated summary.
+ham,I have completed the security task and sent the updated audit notes.
+ham,I have completed the interview task and sent the updated schedule.
+ham,I have completed the coding task and sent the updated source code.
+ham,I have completed the marketing task and sent the updated presentation.
+ham,I have completed the documentation task and sent the updated manual.
+ham,I have completed the evaluation task and sent the updated rubric.
+ham,I have completed the deployment task and sent the updated deployment guide.
+ham,I have completed the requirements task and sent the updated requirements list.
+ham,I have completed the database task and sent the updated schema.
+ham,I have completed the UI review task and sent the updated screenshots.
+ham,I have completed the performance task and sent the updated benchmark.
+ham,I have completed the meeting task and sent the updated agenda.
+ham,I have completed the training task and sent the updated worksheet.
+ham,I have completed the feedback task and sent the updated feedback form.
+ham,I have completed the exam task and sent the updated timetable.
+ham,"Hello Rahul, let us meet at Conference Room A to discuss website."
+ham,"Hello Priya, let us meet at Meeting Room 2 to discuss mobile app."
+ham,"Hello Aman, let us meet at Lab 3 to discuss AI model."
+ham,"Hello Neha, let us meet at Room 101 to discuss database."
+ham,"Hello Vikram, let us meet at Admin Office to discuss college portal."
+ham,"Hello Kiran, let us meet at Server Room to discuss cloud system."
+ham,"Hello Simran, let us meet at Training Hall to discuss placement."
+ham,"Hello Arjun, let us meet at Computer Lab to discuss web dashboard."
+ham,"Hello Riya, let us meet at Seminar Hall to discuss product launch."
+ham,"Hello Sahil, let us meet at Library to discuss API."
+ham,"Hello Pooja, let us meet at Department Office to discuss final year."
+ham,"Hello Nikhil, let us meet at Lab 4 to discuss backend."
+ham,"Hello Anjali, let us meet at Room 204 to discuss student portal."
+ham,"Hello Deepak, let us meet at Database Lab to discuss library system."
+ham,"Hello Meera, let us meet at Design Studio to discuss attendance app."
+ham,"Hello Rohan, let us meet at Innovation Lab to discuss analytics."
+ham,"Hello Isha, let us meet at Workshop to discuss robotics."
+ham,"Hello Varun, let us meet at Training Lab to discuss machine learning."
+ham,"Hello Tanvi, let us meet at Room 305 to discuss chatbot."
+ham,"Hello Aditya, let us meet at Exam Hall to discuss coursework."
+ham,The project deadline is Friday. Please submit your work on time.
+ham,The design deadline is Wednesday. Please submit your work on time.
+ham,The research deadline is Thursday. Please submit your work on time.
+ham,The testing deadline is Monday. Please submit your work on time.
+ham,The budget deadline is Tuesday. Please submit your work on time.
+ham,The security deadline is Sunday. Please submit your work on time.
+ham,The interview deadline is Friday. Please submit your work on time.
+ham,The coding deadline is Saturday. Please submit your work on time.
+ham,The marketing deadline is Monday. Please submit your work on time.
+ham,The documentation deadline is Tuesday. Please submit your work on time.
+ham,The evaluation deadline is Wednesday. Please submit your work on time.
+ham,The deployment deadline is Thursday. Please submit your work on time.
+ham,The requirements deadline is Friday. Please submit your work on time.
+ham,The database deadline is Monday. Please submit your work on time.
+ham,The UI review deadline is Saturday. Please submit your work on time.
+ham,The performance deadline is Sunday. Please submit your work on time.
+ham,The meeting deadline is Tuesday. Please submit your work on time.
+ham,The training deadline is Wednesday. Please submit your work on time.
+ham,The feedback deadline is Thursday. Please submit your work on time.
+ham,The exam deadline is Friday. Please submit your work on time.
+ham,Attached is the report for the website presentation.
+ham,Attached is the wireframes for the mobile app presentation.
+ham,Attached is the results for the AI model presentation.
+ham,Attached is the test plan for the database presentation.
+ham,Attached is the summary for the college portal presentation.
+ham,Attached is the audit notes for the cloud system presentation.
+ham,Attached is the schedule for the placement presentation.
+ham,Attached is the source code for the web dashboard presentation.
+ham,Attached is the presentation for the product launch presentation.
+ham,Attached is the manual for the API presentation.
+ham,Attached is the rubric for the final year presentation.
+ham,Attached is the deployment guide for the backend presentation.
+ham,Attached is the requirements list for the student portal presentation.
+ham,Attached is the schema for the library system presentation.
+ham,Attached is the screenshots for the attendance app presentation.
+ham,Attached is the benchmark for the analytics presentation.
+ham,Attached is the agenda for the robotics presentation.
+ham,Attached is the worksheet for the machine learning presentation.
+ham,Attached is the feedback form for the chatbot presentation.
+ham,Attached is the timetable for the coursework presentation.
+ham,Could you review the project section and reply with your feedback?
+ham,Could you review the design section and reply with your feedback?
+ham,Could you review the research section and reply with your feedback?
+ham,Could you review the testing section and reply with your feedback?
+ham,Could you review the budget section and reply with your feedback?
+ham,Could you review the security section and reply with your feedback?
+ham,Could you review the interview section and reply with your feedback?
+ham,Could you review the coding section and reply with your feedback?
+ham,Could you review the marketing section and reply with your feedback?
+ham,Could you review the documentation section and reply with your feedback?
+ham,Could you review the evaluation section and reply with your feedback?
+ham,Could you review the deployment section and reply with your feedback?
+ham,Could you review the requirements section and reply with your feedback?
+ham,Could you review the database section and reply with your feedback?
+ham,Could you review the UI review section and reply with your feedback?
+ham,Could you review the performance section and reply with your feedback?
+ham,Could you review the meeting section and reply with your feedback?
+ham,Could you review the training section and reply with your feedback?
+ham,Could you review the feedback section and reply with your feedback?
+ham,Could you review the exam section and reply with your feedback?
+ham,A reminder that the website call is scheduled for Monday at 10 AM.
+ham,A reminder that the mobile app call is scheduled for Tuesday at 11 AM.
+ham,A reminder that the AI model call is scheduled for Wednesday at 2 PM.
+ham,A reminder that the database call is scheduled for Thursday at 3 PM.
+ham,A reminder that the college portal call is scheduled for Friday at 9 AM.
+ham,A reminder that the cloud system call is scheduled for Saturday at 4 PM.
+ham,A reminder that the placement call is scheduled for Monday at 12 PM.
+ham,A reminder that the web dashboard call is scheduled for Tuesday at 5 PM.
+ham,A reminder that the product launch call is scheduled for Wednesday at 1 PM.
+ham,A reminder that the API call is scheduled for Thursday at 10 AM.
+ham,A reminder that the final year call is scheduled for Friday at 11 AM.
+ham,A reminder that the backend call is scheduled for Saturday at 2 PM.
+ham,A reminder that the student portal call is scheduled for Monday at 3 PM.
+ham,A reminder that the library system call is scheduled for Tuesday at 9 AM.
+ham,A reminder that the attendance app call is scheduled for Wednesday at 4 PM.
+ham,A reminder that the analytics call is scheduled for Thursday at 12 PM.
+ham,A reminder that the robotics call is scheduled for Friday at 1 PM.
+ham,A reminder that the machine learning call is scheduled for Saturday at 10 AM.
+ham,A reminder that the chatbot call is scheduled for Monday at 5 PM.
+ham,A reminder that the coursework call is scheduled for Tuesday at 8 AM.
+ham,"Hi Rahul, I am available for a call about project after 10 AM."
+ham,"Hi Priya, I am available for a call about design after 11 AM."
+ham,"Hi Aman, I am available for a call about research after 2 PM."
+ham,"Hi Neha, I am available for a call about testing after 3 PM."
+ham,"Hi Vikram, I am available for a call about budget after 9 AM."
+ham,"Hi Kiran, I am available for a call about security after 4 PM."
+ham,"Hi Simran, I am available for a call about interview after 12 PM."
+ham,"Hi Arjun, I am available for a call about coding after 5 PM."
+ham,"Hi Riya, I am available for a call about marketing after 1 PM."
+ham,"Hi Sahil, I am available for a call about documentation after 10 AM."
+ham,"Hi Pooja, I am available for a call about evaluation after 11 AM."
+ham,"Hi Nikhil, I am available for a call about deployment after 2 PM."
+ham,"Hi Anjali, I am available for a call about requirements after 3 PM."
+ham,"Hi Deepak, I am available for a call about database after 9 AM."
+ham,"Hi Meera, I am available for a call about UI review after 4 PM."
+ham,"Hi Rohan, I am available for a call about performance after 12 PM."
+ham,"Hi Isha, I am available for a call about meeting after 1 PM."
+ham,"Hi Varun, I am available for a call about training after 10 AM."
+ham,"Hi Tanvi, I am available for a call about feedback after 5 PM."
+ham,"Hi Aditya, I am available for a call about exam after 8 AM."
+ham,Please add your name to the website attendance sheet.
+ham,Please add your name to the mobile app attendance sheet.
+ham,Please add your name to the AI model attendance sheet.
+ham,Please add your name to the database attendance sheet.
+ham,Please add your name to the college portal attendance sheet.
+ham,Please add your name to the cloud system attendance sheet.
+ham,Please add your name to the placement attendance sheet.
+ham,Please add your name to the web dashboard attendance sheet.
+ham,Please add your name to the product launch attendance sheet.
+ham,Please add your name to the API attendance sheet.
+ham,Please add your name to the final year attendance sheet.
+ham,Please add your name to the backend attendance sheet.
+ham,Please add your name to the student portal attendance sheet.
+ham,Please add your name to the library system attendance sheet.
+ham,Please add your name to the attendance app attendance sheet.
+ham,Please add your name to the analytics attendance sheet.
+ham,Please add your name to the robotics attendance sheet.
+ham,Please add your name to the machine learning attendance sheet.
+ham,Please add your name to the chatbot attendance sheet.
+ham,Please add your name to the coursework attendance sheet.
+ham,The project report has been approved by Dr. Sharma.
+ham,The design report has been approved by Prof. Verma.
+ham,The research report has been approved by Dr. Singh.
+ham,The testing report has been approved by Mr. Kapoor.
+ham,The budget report has been approved by Ms. Rao.
+ham,The security report has been approved by Dr. Bose.
+ham,The interview report has been approved by Ms. Iyer.
+ham,The coding report has been approved by Prof. Das.
+ham,The marketing report has been approved by Mr. Mehta.
+ham,The documentation report has been approved by Dr. Nair.
+ham,The evaluation report has been approved by Prof. Gupta.
+ham,The deployment report has been approved by Mr. Jain.
+ham,The requirements report has been approved by Ms. Patel.
+ham,The database report has been approved by Dr. Roy.
+ham,The UI review report has been approved by Prof. Menon.
+ham,The performance report has been approved by Ms. Sen.
+ham,The meeting report has been approved by Dr. Joshi.
+ham,The training report has been approved by Prof. Khan.
+ham,The feedback report has been approved by Mr. Chatterjee.
+ham,The exam report has been approved by Dr. Mishra.
+ham,Thank you for attending the website session yesterday.
+ham,Thank you for attending the mobile app session yesterday.
+ham,Thank you for attending the AI model session yesterday.
+ham,Thank you for attending the database session yesterday.
+ham,Thank you for attending the college portal session yesterday.
+ham,Thank you for attending the cloud system session yesterday.
+ham,Thank you for attending the placement session yesterday.
+ham,Thank you for attending the web dashboard session yesterday.
+ham,Thank you for attending the product launch session yesterday.
+ham,Thank you for attending the API session yesterday.
+ham,Thank you for attending the final year session yesterday.
+ham,Thank you for attending the backend session yesterday.
+ham,Thank you for attending the student portal session yesterday.
+ham,Thank you for attending the library system session yesterday.
+ham,Thank you for attending the attendance app session yesterday.
+ham,Thank you for attending the analytics session yesterday.
+ham,Thank you for attending the robotics session yesterday.
+ham,Thank you for attending the machine learning session yesterday.
+ham,Thank you for attending the chatbot session yesterday.
+ham,Thank you for attending the coursework session yesterday.
+ham,I will share the final report after the project review.
+ham,I will share the final wireframes after the design review.
+ham,I will share the final results after the research review.
+ham,I will share the final test plan after the testing review.
+ham,I will share the final summary after the budget review.
+ham,I will share the final audit notes after the security review.
+ham,I will share the final schedule after the interview review.
+ham,I will share the final source code after the coding review.
+ham,I will share the final presentation after the marketing review.
+ham,I will share the final manual after the documentation review.
+ham,I will share the final rubric after the evaluation review.
+ham,I will share the final deployment guide after the deployment review.
+ham,I will share the final requirements list after the requirements review.
+ham,I will share the final schema after the database review.
+ham,I will share the final screenshots after the UI review review.
+ham,I will share the final benchmark after the performance review.
+ham,I will share the final agenda after the meeting review.
+ham,I will share the final worksheet after the training review.
+ham,I will share the final feedback form after the feedback review.
+ham,I will share the final timetable after the exam review.
+ham,Can we move the project discussion to Monday at 10 AM?
+ham,Can we move the design discussion to Tuesday at 11 AM?
+ham,Can we move the research discussion to Wednesday at 2 PM?
+ham,Can we move the testing discussion to Thursday at 3 PM?
+ham,Can we move the budget discussion to Friday at 9 AM?
+ham,Can we move the security discussion to Saturday at 4 PM?
+ham,Can we move the interview discussion to Monday at 12 PM?
+ham,Can we move the coding discussion to Tuesday at 5 PM?
+ham,Can we move the marketing discussion to Wednesday at 1 PM?
+ham,Can we move the documentation discussion to Thursday at 10 AM?
+ham,Can we move the evaluation discussion to Friday at 11 AM?
+ham,Can we move the deployment discussion to Saturday at 2 PM?
+ham,Can we move the requirements discussion to Monday at 3 PM?
+ham,Can we move the database discussion to Tuesday at 9 AM?
+ham,Can we move the UI review discussion to Wednesday at 4 PM?
+ham,Can we move the performance discussion to Thursday at 12 PM?
+ham,Can we move the meeting discussion to Friday at 1 PM?
+ham,Can we move the training discussion to Saturday at 10 AM?
+ham,Can we move the feedback discussion to Monday at 5 PM?
+ham,Can we move the exam discussion to Tuesday at 8 AM?
+ham,Your appointment for project is confirmed at Conference Room A on Monday.
+ham,Your appointment for design is confirmed at Meeting Room 2 on Tuesday.
+ham,Your appointment for research is confirmed at Lab 3 on Wednesday.
+ham,Your appointment for testing is confirmed at Room 101 on Thursday.
+ham,Your appointment for budget is confirmed at Admin Office on Friday.
+ham,Your appointment for security is confirmed at Server Room on Saturday.
+ham,Your appointment for interview is confirmed at Training Hall on Monday.
+ham,Your appointment for coding is confirmed at Computer Lab on Tuesday.
+ham,Your appointment for marketing is confirmed at Seminar Hall on Wednesday.
+ham,Your appointment for documentation is confirmed at Library on Thursday.
+ham,Your appointment for evaluation is confirmed at Department Office on Friday.
+ham,Your appointment for deployment is confirmed at Lab 4 on Saturday.
+ham,Your appointment for requirements is confirmed at Room 204 on Monday.
+ham,Your appointment for database is confirmed at Database Lab on Tuesday.
+ham,Your appointment for UI review is confirmed at Design Studio on Wednesday.
+ham,Your appointment for performance is confirmed at Innovation Lab on Thursday.
+ham,Your appointment for meeting is confirmed at Workshop on Friday.
+ham,Your appointment for training is confirmed at Training Lab on Saturday.
+ham,Your appointment for feedback is confirmed at Room 305 on Monday.
+ham,Your appointment for exam is confirmed at Exam Hall on Tuesday.

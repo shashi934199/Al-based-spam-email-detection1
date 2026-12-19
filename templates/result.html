@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detection Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <main class="container">
+        <h1>Detection Result</h1>
+
+        {% if result == "Spam" %}
+            <h2 class="spam">SPAM EMAIL DETECTED</h2>
+        {% else %}
+            <h2 class="safe">NOT SPAM EMAIL</h2>
+        {% endif %}
+
+        <h3>Entered Email:</h3>
+        <div class="email-box">{{ email }}</div>
+
+        <div class="links">
+            <a href="{{ url_for('dashboard') }}">Back to Dashboard</a>
+            <a href="{{ url_for('history') }}">View History</a>
+        </div>
+    </main>
+</body>
+</html>
